@@ -1,46 +1,46 @@
 {
 	"schemaVersion": 2,
 	"repository": "any-tdf/any-tdf",
-	"updatedAt": "2026-11-16T09:45:37.603Z",
+	"updatedAt": "2026-11-23T10:47:49.458Z",
 	"current": {
 		"github": {
-			"stars": 781,
+			"stars": 779,
 			"forks": 44,
 			"openIssues": 2,
 			"openPullRequests": 0
 		},
 		"npm": {
 			"period": {
-				"start": "2026-11-09",
-				"end": "2026-11-15"
+				"start": "2026-11-16",
+				"end": "2026-11-22"
 			},
-			"coreWeeklyDownloads": 70,
-			"ecosystemWeeklyDownloads": 153,
+			"coreWeeklyDownloads": 75,
+			"ecosystemWeeklyDownloads": 145,
 			"packages": [
 				{
 					"name": "stdf",
 					"group": "core",
-					"weeklyDownloads": 41
+					"weeklyDownloads": 36
 				},
 				{
 					"name": "rtdf",
 					"group": "core",
-					"weeklyDownloads": 6
+					"weeklyDownloads": 10
 				},
 				{
 					"name": "vtdf",
 					"group": "core",
-					"weeklyDownloads": 7
+					"weeklyDownloads": 8
 				},
 				{
 					"name": "@any-tdf/common",
 					"group": "core",
-					"weeklyDownloads": 16
+					"weeklyDownloads": 21
 				},
 				{
 					"name": "create-any-tdf",
 					"group": "tooling",
-					"weeklyDownloads": 9
+					"weeklyDownloads": 4
 				},
 				{
 					"name": "@any-tdf/react-motion",
@@ -50,27 +50,27 @@
 				{
 					"name": "@any-tdf/vue-motion",
 					"group": "motion",
-					"weeklyDownloads": 9
+					"weeklyDownloads": 10
 				},
 				{
 					"name": "@any-tdf/react-confetti",
 					"group": "effects",
-					"weeklyDownloads": 9
+					"weeklyDownloads": 17
 				},
 				{
 					"name": "@any-tdf/vue-confetti",
 					"group": "effects",
-					"weeklyDownloads": 8
+					"weeklyDownloads": 9
 				},
 				{
 					"name": "@any-tdf/vite-plugin-md-ts",
 					"group": "tooling",
-					"weeklyDownloads": 11
+					"weeklyDownloads": 6
 				},
 				{
 					"name": "@any-tdf/vite-plugin-svg-symbol",
 					"group": "tooling",
-					"weeklyDownloads": 25
+					"weeklyDownloads": 12
 				}
 			]
 		}
@@ -264,6 +264,7 @@
 		["2026-10-26", 778, 44, 2, 0, 57, 113],
 		["2026-11-02", 779, 44, 2, 0, 53, 182],
 		["2026-11-09", 780, 44, 2, 0, 106, 174],
-		["2026-11-16", 781, 44, 2, 0, 70, 153]
+		["2026-11-16", 781, 44, 2, 0, 70, 153],
+		["2026-11-23", 779, 44, 2, 0, 75, 145]
 	]
 }
