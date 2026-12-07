@@ -1,76 +1,76 @@
 {
 	"schemaVersion": 2,
 	"repository": "any-tdf/any-tdf",
-	"updatedAt": "2026-11-30T11:36:50.944Z",
+	"updatedAt": "2026-12-07T11:34:55.688Z",
 	"current": {
 		"github": {
-			"stars": 778,
+			"stars": 777,
 			"forks": 44,
 			"openIssues": 2,
 			"openPullRequests": 0
 		},
 		"npm": {
 			"period": {
-				"start": "2026-11-23",
-				"end": "2026-11-29"
+				"start": "2026-11-30",
+				"end": "2026-12-06"
 			},
-			"coreWeeklyDownloads": 179,
-			"ecosystemWeeklyDownloads": 259,
+			"coreWeeklyDownloads": 391,
+			"ecosystemWeeklyDownloads": 539,
 			"packages": [
 				{
 					"name": "stdf",
 					"group": "core",
-					"weeklyDownloads": 137
+					"weeklyDownloads": 324
 				},
 				{
 					"name": "rtdf",
 					"group": "core",
-					"weeklyDownloads": 5
+					"weeklyDownloads": 19
 				},
 				{
 					"name": "vtdf",
 					"group": "core",
-					"weeklyDownloads": 9
+					"weeklyDownloads": 23
 				},
 				{
 					"name": "@any-tdf/common",
 					"group": "core",
-					"weeklyDownloads": 28
+					"weeklyDownloads": 25
 				},
 				{
 					"name": "create-any-tdf",
 					"group": "tooling",
-					"weeklyDownloads": 7
+					"weeklyDownloads": 16
 				},
 				{
 					"name": "@any-tdf/react-motion",
 					"group": "motion",
-					"weeklyDownloads": 12
+					"weeklyDownloads": 16
 				},
 				{
 					"name": "@any-tdf/vue-motion",
 					"group": "motion",
-					"weeklyDownloads": 8
+					"weeklyDownloads": 18
 				},
 				{
 					"name": "@any-tdf/react-confetti",
 					"group": "effects",
-					"weeklyDownloads": 13
+					"weeklyDownloads": 19
 				},
 				{
 					"name": "@any-tdf/vue-confetti",
 					"group": "effects",
-					"weeklyDownloads": 13
+					"weeklyDownloads": 14
 				},
 				{
 					"name": "@any-tdf/vite-plugin-md-ts",
 					"group": "tooling",
-					"weeklyDownloads": 11
+					"weeklyDownloads": 22
 				},
 				{
 					"name": "@any-tdf/vite-plugin-svg-symbol",
 					"group": "tooling",
-					"weeklyDownloads": 16
+					"weeklyDownloads": 43
 				}
 			]
 		}
@@ -266,6 +266,7 @@
 		["2026-11-09", 780, 44, 2, 0, 106, 174],
 		["2026-11-16", 781, 44, 2, 0, 70, 153],
 		["2026-11-23", 779, 44, 2, 0, 75, 145],
-		["2026-11-30", 778, 44, 2, 0, 179, 259]
+		["2026-11-30", 778, 44, 2, 0, 179, 259],
+		["2026-12-07", 777, 44, 2, 0, 391, 539]
 	]
 }
